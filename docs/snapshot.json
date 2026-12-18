@@ -1,0 +1,514 @@
+{
+  "total_raw_leads": 18,
+  "unique_leads": 15,
+  "duplicates_merged": 3,
+  "enrichment_hit_rate": {
+    "company_size": {
+      "hits": 14,
+      "total": 15,
+      "rate": 0.9333
+    },
+    "industry": {
+      "hits": 14,
+      "total": 15,
+      "rate": 0.9333
+    },
+    "tech_stack": {
+      "hits": 12,
+      "total": 15,
+      "rate": 0.8
+    },
+    "funding_signal": {
+      "hits": 12,
+      "total": 15,
+      "rate": 0.8
+    }
+  },
+  "score_distribution": {
+    "0_to_39": 3,
+    "40_to_69": 3,
+    "70_to_100": 9
+  },
+  "outbound_ready": 9,
+  "outbound_blocked": 3,
+  "outbound_hold": 3,
+  "leads": [
+    {
+      "lead_id": "L003",
+      "company": "Helios Billing",
+      "person": "Marcus Reed",
+      "role": "Head of Marketing",
+      "email": "marcus@heliosbilling.example",
+      "score": 100,
+      "score_reasons": [
+        "company size 45 in the 11 to 50 sweet spot: +20",
+        "industry Fintech is a target industry: +25",
+        "role Head of Marketing is a senior decision maker role: +25",
+        "funding signal Series A: +20",
+        "tech stack includes Salesforce: +10"
+      ],
+      "enriched": {
+        "company_size": 45,
+        "industry": "Fintech",
+        "tech_stack": [
+          "Salesforce"
+        ],
+        "funding_signal": "Series A"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Marcus, saw Helios Billing is growing in Fintech after its Series A round."
+    },
+    {
+      "lead_id": "L001",
+      "company": "Northwind Analytics",
+      "person": "Priya Nair",
+      "role": "VP Growth",
+      "email": "priya@northwind.example",
+      "score": 95,
+      "score_reasons": [
+        "company size 120 in the 51 to 200 band: +15",
+        "industry SaaS is a target industry: +25",
+        "role VP Growth is a senior decision maker role: +25",
+        "funding signal Series B: +20",
+        "tech stack includes HubSpot: +10"
+      ],
+      "enriched": {
+        "company_size": 120,
+        "industry": "SaaS",
+        "tech_stack": [
+          "HubSpot",
+          "Snowflake"
+        ],
+        "funding_signal": "Series B"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Priya, saw Northwind Analytics is growing in SaaS after its Series B round."
+    },
+    {
+      "lead_id": "L005",
+      "company": "Cartlane Commerce",
+      "person": "Sofia Alvarez",
+      "role": "Director of Growth",
+      "email": "sofia@cartlane.example",
+      "score": 95,
+      "score_reasons": [
+        "company size 80 in the 51 to 200 band: +15",
+        "industry Ecommerce is a target industry: +25",
+        "role Director of Growth is a senior decision maker role: +25",
+        "funding signal Series A: +20",
+        "tech stack includes HubSpot: +10"
+      ],
+      "enriched": {
+        "company_size": 80,
+        "industry": "Ecommerce",
+        "tech_stack": [
+          "HubSpot",
+          "Shopify"
+        ],
+        "funding_signal": "Series A"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "industry_fallback",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_fallback"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Sofia, saw Cartlane Commerce is growing in Ecommerce after its Series A round."
+    },
+    {
+      "lead_id": "L008",
+      "company": "RivalReach",
+      "person": "Elena Brooks",
+      "role": "Head of Growth",
+      "email": "elena@rivalreach.example",
+      "score": 95,
+      "score_reasons": [
+        "company size 60 in the 51 to 200 band: +15",
+        "industry SaaS is a target industry: +25",
+        "role Head of Growth is a senior decision maker role: +25",
+        "funding signal Series A: +20",
+        "tech stack includes HubSpot: +10"
+      ],
+      "enriched": {
+        "company_size": 60,
+        "industry": "SaaS",
+        "tech_stack": [
+          "HubSpot"
+        ],
+        "funding_signal": "Series A"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "BLOCKED",
+      "outbound_reason": "competitor domain",
+      "first_line": null
+    },
+    {
+      "lead_id": "L015",
+      "company": "Cloudhaven SaaS",
+      "person": "Nina Petrov",
+      "role": "Head of Demand Generation",
+      "email": "nina@cloudhaven.example",
+      "score": 95,
+      "score_reasons": [
+        "company size 55 in the 51 to 200 band: +15",
+        "industry SaaS is a target industry: +25",
+        "role Head of Demand Generation is a senior decision maker role: +25",
+        "funding signal Series A: +20",
+        "tech stack includes HubSpot, Salesforce: +10"
+      ],
+      "enriched": {
+        "company_size": 55,
+        "industry": "SaaS",
+        "tech_stack": [
+          "HubSpot",
+          "Salesforce"
+        ],
+        "funding_signal": "Series A"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Nina, saw Cloudhaven SaaS is growing in SaaS after its Series A round."
+    },
+    {
+      "lead_id": "L006",
+      "company": "MediRoute Health",
+      "person": "Daniel Kim",
+      "role": "Founder",
+      "email": "daniel@mediroute.example",
+      "score": 90,
+      "score_reasons": [
+        "company size 30 in the 11 to 50 sweet spot: +20",
+        "industry Healthcare Tech is a target industry: +25",
+        "role Founder is a senior decision maker role: +25",
+        "funding signal Seed: +10",
+        "tech stack includes Salesforce: +10"
+      ],
+      "enriched": {
+        "company_size": 30,
+        "industry": "Healthcare Tech",
+        "tech_stack": [
+          "Salesforce"
+        ],
+        "funding_signal": "Seed"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Daniel, saw MediRoute Health is growing in Healthcare Tech after its Seed round."
+    },
+    {
+      "lead_id": "L011",
+      "company": "Brightcart Retail",
+      "person": "Omar Haddad",
+      "role": "VP Growth",
+      "email": "omar@brightcart.example",
+      "score": 85,
+      "score_reasons": [
+        "company size 150 in the 51 to 200 band: +15",
+        "industry Ecommerce is a target industry: +25",
+        "role VP Growth is a senior decision maker role: +25",
+        "funding signal Series B: +20",
+        "no target tech in stack: +0"
+      ],
+      "enriched": {
+        "company_size": 150,
+        "industry": "Ecommerce",
+        "tech_stack": [
+          "Shopify"
+        ],
+        "funding_signal": "Series B"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Omar, saw Brightcart Retail is growing in Ecommerce after its Series B round."
+    },
+    {
+      "lead_id": "L012",
+      "company": "Ledgerline Finance",
+      "person": "Grace Liu",
+      "role": "Director of Marketing",
+      "email": "grace@ledgerline.example",
+      "score": 85,
+      "score_reasons": [
+        "company size 90 in the 51 to 200 band: +15",
+        "industry Fintech is a target industry: +25",
+        "role Director of Marketing is a senior decision maker role: +25",
+        "funding signal Seed: +10",
+        "tech stack includes HubSpot: +10"
+      ],
+      "enriched": {
+        "company_size": 90,
+        "industry": "Fintech",
+        "tech_stack": [
+          "HubSpot"
+        ],
+        "funding_signal": "Seed"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Grace, saw Ledgerline Finance is growing in Fintech after its Seed round."
+    },
+    {
+      "lead_id": "L007",
+      "company": "Betflare Gaming",
+      "person": "Tom Becker",
+      "role": "VP Marketing",
+      "email": "tom@betflare.example",
+      "score": 70,
+      "score_reasons": [
+        "company size 200 in the 51 to 200 band: +15",
+        "industry Gambling is not a target industry: +0",
+        "role VP Marketing is a senior decision maker role: +25",
+        "funding signal Series B: +20",
+        "tech stack includes HubSpot: +10"
+      ],
+      "enriched": {
+        "company_size": 200,
+        "industry": "Gambling",
+        "tech_stack": [
+          "HubSpot"
+        ],
+        "funding_signal": "Series B"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "BLOCKED",
+      "outbound_reason": "restricted industry: Gambling",
+      "first_line": null
+    },
+    {
+      "lead_id": "L009",
+      "company": "Quiet Quill Software",
+      "person": "James Osei",
+      "role": "Growth Manager",
+      "email": "",
+      "score": 60,
+      "score_reasons": [
+        "company size 25 in the 11 to 50 sweet spot: +20",
+        "industry SaaS is a target industry: +25",
+        "role Growth Manager is a manager or lead role: +15",
+        "funding signal Bootstrapped: +0",
+        "no target tech in stack: +0"
+      ],
+      "enriched": {
+        "company_size": 25,
+        "industry": "SaaS",
+        "tech_stack": [
+          "Mailchimp"
+        ],
+        "funding_signal": "Bootstrapped"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "BLOCKED",
+      "outbound_reason": "missing email",
+      "first_line": null
+    },
+    {
+      "lead_id": "L017",
+      "company": "Paynest Finance",
+      "person": "Ravi Shah",
+      "role": "",
+      "email": "ravi@paynest.example",
+      "score": 55,
+      "score_reasons": [
+        "company size 40 in the 11 to 50 sweet spot: +20",
+        "industry Fintech is a target industry: +25",
+        "role missing: +0",
+        "funding signal unknown: +0",
+        "tech stack includes Salesforce: +10"
+      ],
+      "enriched": {
+        "company_size": 40,
+        "industry": "Fintech",
+        "tech_stack": [
+          "Salesforce"
+        ],
+        "funding_signal": null
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "industry_fallback",
+        "tech_stack": "tech_fallback",
+        "funding_signal": "miss"
+      },
+      "outbound_status": "HOLD",
+      "outbound_reason": "unsupplied field: funding_signal",
+      "first_line": null
+    },
+    {
+      "lead_id": "L018",
+      "company": "Greenfield Logistics",
+      "person": "Emma Wilson",
+      "role": "VP Operations",
+      "email": "emma@greenfield.example",
+      "score": 55,
+      "score_reasons": [
+        "company size 500 above 200: +10",
+        "industry Logistics is not a target industry: +0",
+        "role VP Operations is a senior decision maker role: +25",
+        "funding signal Series B: +20",
+        "no target tech in stack: +0"
+      ],
+      "enriched": {
+        "company_size": 500,
+        "industry": "Logistics",
+        "tech_stack": null,
+        "funding_signal": "Series B"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "miss",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Emma, saw Greenfield Logistics is growing in Logistics after its Series B round."
+    },
+    {
+      "lead_id": "L010",
+      "company": "Fathom Freight",
+      "person": "Laura Chen",
+      "role": "Marketing Manager",
+      "email": "laura@fathomfreight.example",
+      "score": 35,
+      "score_reasons": [
+        "company size 300 above 200: +10",
+        "industry Logistics is not a target industry: +0",
+        "role Marketing Manager is a manager or lead role: +15",
+        "funding signal unknown: +0",
+        "tech stack includes Salesforce: +10"
+      ],
+      "enriched": {
+        "company_size": 300,
+        "industry": "Logistics",
+        "tech_stack": [
+          "Salesforce"
+        ],
+        "funding_signal": null
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "tech_db",
+        "funding_signal": "miss"
+      },
+      "outbound_status": "HOLD",
+      "outbound_reason": "unsupplied field: funding_signal",
+      "first_line": null
+    },
+    {
+      "lead_id": "L014",
+      "company": "Unknown Ventures",
+      "person": "Alex Morgan",
+      "role": "Growth Lead",
+      "email": "alex@unknownventures.example",
+      "score": 15,
+      "score_reasons": [
+        "company size unknown: +0",
+        "industry unknown: +0",
+        "role Growth Lead is a manager or lead role: +15",
+        "funding signal unknown: +0",
+        "no target tech in stack: +0"
+      ],
+      "enriched": {
+        "company_size": null,
+        "industry": null,
+        "tech_stack": null,
+        "funding_signal": null
+      },
+      "provenance": {
+        "company_size": "miss",
+        "industry": "miss",
+        "tech_stack": "miss",
+        "funding_signal": "miss"
+      },
+      "outbound_status": "HOLD",
+      "outbound_reason": "unsupplied field: industry",
+      "first_line": null
+    },
+    {
+      "lead_id": "L013",
+      "company": "Smallnest Studios",
+      "person": "Ben Carter",
+      "role": "Coordinator",
+      "email": "ben@smallnest.example",
+      "score": 5,
+      "score_reasons": [
+        "company size 8 below 11: +0",
+        "industry Media is not a target industry: +0",
+        "role Coordinator is an individual contributor role: +5",
+        "funding signal Bootstrapped: +0",
+        "no target tech in stack: +0"
+      ],
+      "enriched": {
+        "company_size": 8,
+        "industry": "Media",
+        "tech_stack": null,
+        "funding_signal": "Bootstrapped"
+      },
+      "provenance": {
+        "company_size": "company_db",
+        "industry": "company_db",
+        "tech_stack": "miss",
+        "funding_signal": "funding_db"
+      },
+      "outbound_status": "READY",
+      "outbound_reason": "gate passed",
+      "first_line": "Hi Ben, saw Smallnest Studios is growing in Media after its Bootstrapped round."
+    }
+  ]
+}

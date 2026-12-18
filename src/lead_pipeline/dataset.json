@@ -1,0 +1,447 @@
+{
+  "competitor_domains": [
+    "rivalreach.example"
+  ],
+  "enrichment_tables": {
+    "company_size": {
+      "betflare.example": [
+        200,
+        "company_db"
+      ],
+      "brightcart.example": [
+        150,
+        "company_db"
+      ],
+      "cartlane.example": [
+        80,
+        "company_db"
+      ],
+      "cloudhaven.example": [
+        55,
+        "company_db"
+      ],
+      "fathomfreight.example": [
+        300,
+        "company_db"
+      ],
+      "greenfield.example": [
+        500,
+        "company_db"
+      ],
+      "heliosbilling.example": [
+        45,
+        "company_db"
+      ],
+      "ledgerline.example": [
+        90,
+        "company_db"
+      ],
+      "mediroute.example": [
+        30,
+        "company_db"
+      ],
+      "northwind.example": [
+        120,
+        "company_db"
+      ],
+      "paynest.example": [
+        40,
+        "company_db"
+      ],
+      "quietquill.example": [
+        25,
+        "company_db"
+      ],
+      "rivalreach.example": [
+        60,
+        "company_db"
+      ],
+      "smallnest.example": [
+        8,
+        "company_db"
+      ]
+    },
+    "funding_signal": {
+      "betflare.example": [
+        "Series B",
+        "funding_db"
+      ],
+      "brightcart.example": [
+        "Series B",
+        "funding_db"
+      ],
+      "cartlane.example": [
+        "Series A",
+        "funding_fallback"
+      ],
+      "cloudhaven.example": [
+        "Series A",
+        "funding_db"
+      ],
+      "greenfield.example": [
+        "Series B",
+        "funding_db"
+      ],
+      "heliosbilling.example": [
+        "Series A",
+        "funding_db"
+      ],
+      "ledgerline.example": [
+        "Seed",
+        "funding_db"
+      ],
+      "mediroute.example": [
+        "Seed",
+        "funding_db"
+      ],
+      "northwind.example": [
+        "Series B",
+        "funding_db"
+      ],
+      "quietquill.example": [
+        "Bootstrapped",
+        "funding_db"
+      ],
+      "rivalreach.example": [
+        "Series A",
+        "funding_db"
+      ],
+      "smallnest.example": [
+        "Bootstrapped",
+        "funding_db"
+      ]
+    },
+    "industry": {
+      "betflare.example": [
+        "Gambling",
+        "company_db"
+      ],
+      "brightcart.example": [
+        "Ecommerce",
+        "company_db"
+      ],
+      "cartlane.example": [
+        "Ecommerce",
+        "industry_fallback"
+      ],
+      "cloudhaven.example": [
+        "SaaS",
+        "company_db"
+      ],
+      "fathomfreight.example": [
+        "Logistics",
+        "company_db"
+      ],
+      "greenfield.example": [
+        "Logistics",
+        "company_db"
+      ],
+      "heliosbilling.example": [
+        "Fintech",
+        "company_db"
+      ],
+      "ledgerline.example": [
+        "Fintech",
+        "company_db"
+      ],
+      "mediroute.example": [
+        "Healthcare Tech",
+        "company_db"
+      ],
+      "northwind.example": [
+        "SaaS",
+        "company_db"
+      ],
+      "paynest.example": [
+        "Fintech",
+        "industry_fallback"
+      ],
+      "quietquill.example": [
+        "SaaS",
+        "company_db"
+      ],
+      "rivalreach.example": [
+        "SaaS",
+        "company_db"
+      ],
+      "smallnest.example": [
+        "Media",
+        "company_db"
+      ]
+    },
+    "tech_stack": {
+      "betflare.example": [
+        [
+          "HubSpot"
+        ],
+        "tech_db"
+      ],
+      "brightcart.example": [
+        [
+          "Shopify"
+        ],
+        "tech_db"
+      ],
+      "cartlane.example": [
+        [
+          "HubSpot",
+          "Shopify"
+        ],
+        "tech_db"
+      ],
+      "cloudhaven.example": [
+        [
+          "HubSpot",
+          "Salesforce"
+        ],
+        "tech_db"
+      ],
+      "fathomfreight.example": [
+        [
+          "Salesforce"
+        ],
+        "tech_db"
+      ],
+      "heliosbilling.example": [
+        [
+          "Salesforce"
+        ],
+        "tech_db"
+      ],
+      "ledgerline.example": [
+        [
+          "HubSpot"
+        ],
+        "tech_db"
+      ],
+      "mediroute.example": [
+        [
+          "Salesforce"
+        ],
+        "tech_db"
+      ],
+      "northwind.example": [
+        [
+          "HubSpot",
+          "Snowflake"
+        ],
+        "tech_db"
+      ],
+      "paynest.example": [
+        [
+          "Salesforce"
+        ],
+        "tech_fallback"
+      ],
+      "quietquill.example": [
+        [
+          "Mailchimp"
+        ],
+        "tech_db"
+      ],
+      "rivalreach.example": [
+        [
+          "HubSpot"
+        ],
+        "tech_db"
+      ]
+    }
+  },
+  "raw_leads": [
+    {
+      "company": "Northwind Analytics",
+      "domain": "northwind.example",
+      "email": "priya@northwind.example",
+      "lead_id": "L001",
+      "person": "Priya Nair",
+      "phone": "+1 555-010-1001",
+      "role": "VP Growth",
+      "source": "webinar"
+    },
+    {
+      "company": "Northwind Analytics",
+      "domain": "northwind.example",
+      "email": "priya@northwind.example",
+      "lead_id": "L002",
+      "person": "Priya Nair",
+      "phone": "",
+      "role": "",
+      "source": "partner list"
+    },
+    {
+      "company": "Helios Billing",
+      "domain": "heliosbilling.example",
+      "email": "marcus@heliosbilling.example",
+      "lead_id": "L003",
+      "person": "Marcus Reed",
+      "phone": "+1 555-010-1003",
+      "role": "Head of Marketing",
+      "source": "conference"
+    },
+    {
+      "company": "Helios Billing",
+      "domain": "heliosbilling.example",
+      "email": "",
+      "lead_id": "L004",
+      "person": "M. Reed",
+      "phone": "(555) 010-1003",
+      "role": "Head of Marketing",
+      "source": "referral"
+    },
+    {
+      "company": "Cartlane Commerce",
+      "domain": "cartlane.example",
+      "email": "sofia@cartlane.example",
+      "lead_id": "L005",
+      "person": "Sofia Alvarez",
+      "phone": "+1 555-010-1005",
+      "role": "Director of Growth",
+      "source": "webinar"
+    },
+    {
+      "company": "MediRoute Health",
+      "domain": "mediroute.example",
+      "email": "daniel@mediroute.example",
+      "lead_id": "L006",
+      "person": "Daniel Kim",
+      "phone": "+1 555-010-1006",
+      "role": "Founder",
+      "source": "inbound form"
+    },
+    {
+      "company": "Betflare Gaming",
+      "domain": "betflare.example",
+      "email": "tom@betflare.example",
+      "lead_id": "L007",
+      "person": "Tom Becker",
+      "phone": "+1 555-010-1007",
+      "role": "VP Marketing",
+      "source": "conference"
+    },
+    {
+      "company": "RivalReach",
+      "domain": "rivalreach.example",
+      "email": "elena@rivalreach.example",
+      "lead_id": "L008",
+      "person": "Elena Brooks",
+      "phone": "+1 555-010-1008",
+      "role": "Head of Growth",
+      "source": "webinar"
+    },
+    {
+      "company": "Quiet Quill Software",
+      "domain": "quietquill.example",
+      "email": "",
+      "lead_id": "L009",
+      "person": "James Osei",
+      "phone": "+1 555-010-1009",
+      "role": "Growth Manager",
+      "source": "partner list"
+    },
+    {
+      "company": "Fathom Freight",
+      "domain": "fathomfreight.example",
+      "email": "laura@fathomfreight.example",
+      "lead_id": "L010",
+      "person": "Laura Chen",
+      "phone": "+1 555-010-1010",
+      "role": "Marketing Manager",
+      "source": "inbound form"
+    },
+    {
+      "company": "Brightcart Retail",
+      "domain": "brightcart.example",
+      "email": "omar@brightcart.example",
+      "lead_id": "L011",
+      "person": "Omar Haddad",
+      "phone": "+1 555-010-1011",
+      "role": "VP Growth",
+      "source": "conference"
+    },
+    {
+      "company": "Ledgerline Finance",
+      "domain": "ledgerline.example",
+      "email": "grace@ledgerline.example",
+      "lead_id": "L012",
+      "person": "Grace Liu",
+      "phone": "+1 555-010-1012",
+      "role": "Director of Marketing",
+      "source": "webinar"
+    },
+    {
+      "company": "Smallnest Studios",
+      "domain": "smallnest.example",
+      "email": "ben@smallnest.example",
+      "lead_id": "L013",
+      "person": "Ben Carter",
+      "phone": "+1 555-010-1013",
+      "role": "Coordinator",
+      "source": "referral"
+    },
+    {
+      "company": "Unknown Ventures",
+      "domain": "unknownventures.example",
+      "email": "alex@unknownventures.example",
+      "lead_id": "L014",
+      "person": "Alex Morgan",
+      "phone": "+1 555-010-1014",
+      "role": "Growth Lead",
+      "source": "inbound form"
+    },
+    {
+      "company": "Cloudhaven SaaS",
+      "domain": "cloudhaven.example",
+      "email": "nina@cloudhaven.example",
+      "lead_id": "L015",
+      "person": "Nina Petrov",
+      "phone": "+1 555-010-1015",
+      "role": "Head of Demand Generation",
+      "source": "conference"
+    },
+    {
+      "company": "Cloudhaven SaaS",
+      "domain": "cloudhaven.example",
+      "email": "nina@cloudhaven.example",
+      "lead_id": "L016",
+      "person": "Nina Petrov",
+      "phone": "+1 555-010-1015",
+      "role": "Head of Demand Generation",
+      "source": "webinar"
+    },
+    {
+      "company": "Paynest Finance",
+      "domain": "paynest.example",
+      "email": "ravi@paynest.example",
+      "lead_id": "L017",
+      "person": "Ravi Shah",
+      "phone": "+1 555-010-1017",
+      "role": "",
+      "source": "partner list"
+    },
+    {
+      "company": "Greenfield Logistics",
+      "domain": "greenfield.example",
+      "email": "emma@greenfield.example",
+      "lead_id": "L018",
+      "person": "Emma Wilson",
+      "phone": "+1 555-010-1018",
+      "role": "VP Operations",
+      "source": "referral"
+    }
+  ],
+  "restricted_industries": [
+    "Gambling",
+    "Tobacco",
+    "Payday Lending"
+  ],
+  "target_industries": [
+    "SaaS",
+    "Fintech",
+    "Healthcare Tech",
+    "Ecommerce"
+  ],
+  "target_tech": [
+    "HubSpot",
+    "Salesforce"
+  ]
+}

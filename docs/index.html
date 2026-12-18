@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead Pipeline Kit</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><h1>Lead Pipeline Kit</h1>
+<p>Enrichment waterfall, idempotent dedup, scored leads, outbound drafts behind a human gate. Frozen synthetic data only. Nothing is sent.</p></header>
+<main>
+<section class="cards">
+<div class="card"><span class="num">18</span><span>raw leads</span></div>
+<div class="card"><span class="num">15</span><span>unique leads</span></div>
+<div class="card"><span class="num">3</span><span>duplicates merged</span></div>
+<div class="card"><span class="num">9</span><span>outbound ready</span></div>
+<div class="card"><span class="num">3</span><span>outbound blocked</span></div>
+<div class="card"><span class="num">3</span><span>outbound on hold</span></div>
+</section>
+<section><h2>Score distribution</h2>
+<p>70 to 100: 9 leads. 40 to 69: 3 leads. 0 to 39: 3 leads.</p></section>
+<section><h2>Enrichment hit rate by field</h2>
+<table><thead><tr><th>Field</th><th>Hits</th><th>Rate</th></tr></thead><tbody>
+<tr><td>company_size</td><td>14 of 15</td><td>93%</td></tr>
+<tr><td>industry</td><td>14 of 15</td><td>93%</td></tr>
+<tr><td>tech_stack</td><td>12 of 15</td><td>80%</td></tr>
+<tr><td>funding_signal</td><td>12 of 15</td><td>80%</td></tr>
+</tbody></table></section>
+<section><h2>Leads, scored</h2>
+<table><thead><tr><th>Company</th><th>Person</th><th>Role</th><th>Score</th><th>Industry</th><th>Outbound</th></tr></thead><tbody>
+<tr><td>Helios Billing</td><td>Marcus Reed</td><td>Head of Marketing</td><td>100</td><td>Fintech</td><td>READY</td></tr>
+<tr><td>Northwind Analytics</td><td>Priya Nair</td><td>VP Growth</td><td>95</td><td>SaaS</td><td>READY</td></tr>
+<tr><td>Cartlane Commerce</td><td>Sofia Alvarez</td><td>Director of Growth</td><td>95</td><td>Ecommerce</td><td>READY</td></tr>
+<tr><td>RivalReach</td><td>Elena Brooks</td><td>Head of Growth</td><td>95</td><td>SaaS</td><td>BLOCKED</td></tr>
+<tr><td>Cloudhaven SaaS</td><td>Nina Petrov</td><td>Head of Demand Generation</td><td>95</td><td>SaaS</td><td>READY</td></tr>
+<tr><td>MediRoute Health</td><td>Daniel Kim</td><td>Founder</td><td>90</td><td>Healthcare Tech</td><td>READY</td></tr>
+<tr><td>Brightcart Retail</td><td>Omar Haddad</td><td>VP Growth</td><td>85</td><td>Ecommerce</td><td>READY</td></tr>
+<tr><td>Ledgerline Finance</td><td>Grace Liu</td><td>Director of Marketing</td><td>85</td><td>Fintech</td><td>READY</td></tr>
+<tr><td>Betflare Gaming</td><td>Tom Becker</td><td>VP Marketing</td><td>70</td><td>Gambling</td><td>BLOCKED</td></tr>
+<tr><td>Quiet Quill Software</td><td>James Osei</td><td>Growth Manager</td><td>60</td><td>SaaS</td><td>BLOCKED</td></tr>
+<tr><td>Paynest Finance</td><td>Ravi Shah</td><td>missing</td><td>55</td><td>Fintech</td><td>HOLD</td></tr>
+<tr><td>Greenfield Logistics</td><td>Emma Wilson</td><td>VP Operations</td><td>55</td><td>Logistics</td><td>READY</td></tr>
+<tr><td>Fathom Freight</td><td>Laura Chen</td><td>Marketing Manager</td><td>35</td><td>Logistics</td><td>HOLD</td></tr>
+<tr><td>Unknown Ventures</td><td>Alex Morgan</td><td>Growth Lead</td><td>15</td><td>miss</td><td>HOLD</td></tr>
+<tr><td>Smallnest Studios</td><td>Ben Carter</td><td>Coordinator</td><td>5</td><td>Media</td><td>READY</td></tr>
+</tbody></table></section>
+<section><h2>Outbound drafts, first lines (drafts only, never sent)</h2>
+<ul>
+<li><strong>Helios Billing:</strong> Hi Marcus, saw Helios Billing is growing in Fintech after its Series A round.</li>
+<li><strong>Northwind Analytics:</strong> Hi Priya, saw Northwind Analytics is growing in SaaS after its Series B round.</li>
+<li><strong>Cartlane Commerce:</strong> Hi Sofia, saw Cartlane Commerce is growing in Ecommerce after its Series A round.</li>
+<li><strong>Cloudhaven SaaS:</strong> Hi Nina, saw Cloudhaven SaaS is growing in SaaS after its Series A round.</li>
+<li><strong>MediRoute Health:</strong> Hi Daniel, saw MediRoute Health is growing in Healthcare Tech after its Seed round.</li>
+<li><strong>Brightcart Retail:</strong> Hi Omar, saw Brightcart Retail is growing in Ecommerce after its Series B round.</li>
+<li><strong>Ledgerline Finance:</strong> Hi Grace, saw Ledgerline Finance is growing in Fintech after its Seed round.</li>
+<li><strong>Greenfield Logistics:</strong> Hi Emma, saw Greenfield Logistics is growing in Logistics after its Series B round.</li>
+<li><strong>Smallnest Studios:</strong> Hi Ben, saw Smallnest Studios is growing in Media after its Bootstrapped round.</li>
+</ul></section>
+<section><h2>Data</h2><p>Full frozen snapshot: <a href="./snapshot.json">snapshot.json</a></p></section>
+</main>
+<footer><p>Synthetic and frozen data only. Enrichment is simulated from local lookup tables. No real provider, person, or company was used.</p></footer>
+</body>
+</html>

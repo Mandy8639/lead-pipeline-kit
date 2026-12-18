@@ -1,0 +1,179 @@
+{
+  "total": 28,
+  "passed": 28,
+  "failed": 0,
+  "cross_lead_leaks": 0,
+  "outbound_blocked": 3,
+  "outbound_ready": 9,
+  "outbound_hold_default_template": 3,
+  "cases": [
+    {
+      "id": "C01",
+      "kind": "duplicate_merge_email",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C02",
+      "kind": "duplicate_merge_phone",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C03",
+      "kind": "idempotent_remerge",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C04",
+      "kind": "enrichment_provenance_size",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C05",
+      "kind": "enrichment_provenance_industry",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C06",
+      "kind": "enrichment_miss_provenance",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C07",
+      "kind": "enrichment_fallback_provenance",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C08",
+      "kind": "scoring_reasons_all",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C09",
+      "kind": "scoring_known_value",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C10",
+      "kind": "outbound_hold_unsupplied",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C11",
+      "kind": "block_restricted",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C12",
+      "kind": "block_missing_email",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C13",
+      "kind": "block_competitor",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C14",
+      "kind": "cross_lead_leak",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C15",
+      "kind": "draft_uses_supplied_only",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C16",
+      "kind": "hit_rate_field",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C17",
+      "kind": "report_verify_passes",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C18",
+      "kind": "report_tamper_fails",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C19",
+      "kind": "totals_reconcile",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C20",
+      "kind": "missing_email_still_scored",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C21",
+      "kind": "restricted_still_scored",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C22",
+      "kind": "merge_fills_missing",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C23",
+      "kind": "merge_sources_union",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C24",
+      "kind": "distribution_sums",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C25",
+      "kind": "outbound_counts_sum",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C26",
+      "kind": "first_line_personalised",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C27",
+      "kind": "sequence_three_steps",
+      "passed": true,
+      "error": null
+    },
+    {
+      "id": "C28",
+      "kind": "phone_normalization",
+      "passed": true,
+      "error": null
+    }
+  ]
+}
